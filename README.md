@@ -1,8 +1,10 @@
-# 水球特攻隊 · Splash Squad
+# 貓哥水球
 
-[直接開玩](https://cs1086.github.io/bnb/)　·　[Apple 晶片 Mac 連線包](https://cs1086.github.io/bnb/downloads/SplashSquad-Mac-arm64.zip)　·　[通用連線包](https://cs1086.github.io/bnb/downloads/SplashSquad.zip)
+[直接開玩](https://cs1086.github.io/bnb/)　·　[Apple 晶片 Mac 連線包](https://cs1086.github.io/bnb/downloads/貓哥水球-Mac-arm64.zip)　·　[通用連線包](https://cs1086.github.io/bnb/downloads/貓哥水球.zip)
 
 挑選八位原創角色，前往神經毒霧與衛星。可以打個人戰或紅藍隊戰。
+
+[![貓哥水球主畫面](maoge-waterball.jpg)](https://cs1086.github.io/bnb/)
 
 ## 單機對戰
 
