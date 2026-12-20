@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-pages>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0884f8">
+  <meta name="description" content="水球特攻隊，放水球、串連鎖、救隊友！在神經毒霧與衛星和電腦或朋友一起對戰。">
+  <link rel="canonical" href="https://cs1086.github.io/bnb/">
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="水球特攻隊 • Splash Squad">
+  <meta property="og:description" content="選一位角色，在神經毒霧與衛星放水球、串連鎖，和朋友或電腦一較高下！">
+  <meta property="og:image" content="https://cs1086.github.io/bnb/art/splash.webp">
+  <meta property="og:url" content="https://cs1086.github.io/bnb/">
+  <title>水球特攻隊 • Splash Squad</title>
+  <link rel="icon" href="./drop.svg" type="image/svg+xml">
+  <link rel="preload" href="./art/splash.webp" as="image">
+  <link rel="preload" href="./art/title.webp" as="image">
+  <link rel="stylesheet" href="./style.css?v=jks1Owyw8xE">
+</head>
+<body>
+  <main id="app">
+    <section id="home" aria-label="遊戲主選單">
+      <div class="illustration" aria-hidden="true"></div>
+      <div id="drift" aria-hidden="true"></div>
+      <div id="account"></div>
+      <div id="utilities"></div>
+      <div class="main-stack">
+        <h1><img src="./art/title.webp" alt="水球特攻隊 Splash Squad" draggable="false"></h1>
+        <div id="choices"></div>
+      </div>
+    </section>
+    <section id="arena" aria-label="水球對戰" hidden></section>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <output id="toast" aria-live="polite"></output>
+    <div id="status" role="status" hidden></div>
+  </main>
+  <noscript>請啟用 JavaScript 來玩水球特攻隊。</noscript>
+  <script type="module" src="./app.js?v=qfrBCuIUWeM"></script>
+</body>
+</html>
